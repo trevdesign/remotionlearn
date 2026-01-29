@@ -1,0 +1,263 @@
+Last login: Mon Jan 12 09:33:00 on console
+trevorschulte@Trevors-MacBook-Pro ~ % ls
+Applications			Downloads			OneDrive - Supio
+code				draft-document-modal-mock.html	Pictures
+Desktop				Library				Public
+dev				Movies
+Documents			Music
+trevorschulte@Trevors-MacBook-Pro ~ % cd code
+trevorschulte@Trevors-MacBook-Pro code % ls
+01aglobalnoti			2a missing docs			3draftfromexample explorations
+01designsystemsetup		2createadoc			images
+01globalnotifications		2draftfromclaudeplan		project1
+01globalnotificationsfirm	2draftingease			references
+01uploadnotification		3draftanimation
+trevorschulte@Trevors-MacBook-Pro code % cd .  
+trevorschulte@Trevors-MacBook-Pro code % ls
+01aglobalnoti			2a missing docs			3draftfromexample explorations
+01designsystemsetup		2createadoc			images
+01globalnotifications		2draftfromclaudeplan		project1
+01globalnotificationsfirm	2draftingease			references
+01uploadnotification		3draftanimation
+trevorschulte@Trevors-MacBook-Pro code % cd .
+trevorschulte@Trevors-MacBook-Pro code % cd ..
+trevorschulte@Trevors-MacBook-Pro ~ % ls
+Applications			Downloads			OneDrive - Supio
+code				draft-document-modal-mock.html	Pictures
+Desktop				Library				Public
+dev				Movies
+Documents			Music
+trevorschulte@Trevors-MacBook-Pro ~ % cd dev
+trevorschulte@Trevors-MacBook-Pro dev % npm install
+npm error code ENOENT
+npm error syscall open
+npm error path /Users/trevorschulte/dev/package.json
+npm error errno -2
+npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/Users/trevorschulte/dev/package.json'
+npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+npm error A complete log of this run can be found in: /Users/trevorschulte/.npm/_logs/2026-01-12T18_29_01_811Z-debug-0.log
+trevorschulte@Trevors-MacBook-Pro dev % mk dir prototype viewer
+zsh: command not found: mk
+trevorschulte@Trevors-MacBook-Pro dev % mkdir prototype-viewer
+trevorschulte@Trevors-MacBook-Pro dev % ls
+claudecodesupio		package-lock.json	redraft
+claudesuperplan		prototype-viewer	redraftside
+trevorschulte@Trevors-MacBook-Pro dev % cd prototype-viewer 
+trevorschulte@Trevors-MacBook-Pro prototype-viewer % npm install            
+npm error code ENOENT
+npm error syscall open
+npm error path /Users/trevorschulte/dev/prototype-viewer/package.json
+npm error errno -2
+npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/Users/trevorschulte/dev/prototype-viewer/package.json'
+npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+npm error A complete log of this run can be found in: /Users/trevorschulte/.npm/_logs/2026-01-12T18_30_33_868Z-debug-0.log
+trevorschulte@Trevors-MacBook-Pro prototype-viewer % git clone https://github.com/codeseals/claude-prototype-viewer.git
+Cloning into 'claude-prototype-viewer'...
+remote: Enumerating objects: 2319, done.
+remote: Counting objects: 100% (586/586), done.
+remote: Compressing objects: 100% (104/104), done.
+remote: Total 2319 (delta 524), reused 527 (delta 481), pack-reused 1733 (from 1)
+Receiving objects: 100% (2319/2319), 2.64 MiB | 5.33 MiB/s, done.
+Resolving deltas: 100% (1504/1504), done.
+trevorschulte@Trevors-MacBook-Pro prototype-viewer % ls
+claude-prototype-viewer	package-lock.json
+trevorschulte@Trevors-MacBook-Pro prototype-viewer % cd ..
+trevorschulte@Trevors-MacBook-Pro dev % ls
+claudecodesupio		package-lock.json	redraft
+claudesuperplan		prototype-viewer	redraftside
+trevorschulte@Trevors-MacBook-Pro dev % cd prototype-viewer 
+trevorschulte@Trevors-MacBook-Pro prototype-viewer % ls
+claude-prototype-viewer	package-lock.json
+trevorschulte@Trevors-MacBook-Pro prototype-viewer % cd ..
+trevorschulte@Trevors-MacBook-Pro dev % rm -rf prototype-viewer 
+trevorschulte@Trevors-MacBook-Pro dev % git clone https://github.com/codeseals/claude-prototype-viewer.git
+
+Cloning into 'claude-prototype-viewer'...
+remote: Enumerating objects: 2319, done.
+remote: Counting objects: 100% (586/586), done.
+remote: Compressing objects: 100% (104/104), done.
+remote: Total 2319 (delta 524), reused 527 (delta 481), pack-reused 1733 (from 1)
+Receiving objects: 100% (2319/2319), 2.64 MiB | 4.22 MiB/s, done.
+Resolving deltas: 100% (1504/1504), done.
+trevorschulte@Trevors-MacBook-Pro dev % ls       
+claude-prototype-viewer	claudesuperplan		redraft
+claudecodesupio		package-lock.json	redraftside
+trevorschulte@Trevors-MacBook-Pro dev % npm install
+npm error code ENOENT
+npm error syscall open
+npm error path /Users/trevorschulte/dev/package.json
+npm error errno -2
+npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/Users/trevorschulte/dev/package.json'
+npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+npm error A complete log of this run can be found in: /Users/trevorschulte/.npm/_logs/2026-01-12T18_34_23_430Z-debug-0.log
+trevorschulte@Trevors-MacBook-Pro dev % cd ..
+trevorschulte@Trevors-MacBook-Pro ~ % ls
+Applications			Downloads			OneDrive - Supio
+code				draft-document-modal-mock.html	Pictures
+Desktop				Library				Public
+dev				Movies
+Documents			Music
+trevorschulte@Trevors-MacBook-Pro ~ % cd dev
+trevorschulte@Trevors-MacBook-Pro dev % ls       
+claude-prototype-viewer	claudesuperplan		redraft
+claudecodesupio		package-lock.json	redraftside
+trevorschulte@Trevors-MacBook-Pro dev % cd claude-prototype-viewer
+trevorschulte@Trevors-MacBook-Pro claude-prototype-viewer % ls
+bin				package.json			tailwind.config.mjs
+components.json			postcss.config.js		tsconfig.app.json
+digital_mailroom_mockup.html	public				tsconfig.json
+index.html			README.default.md		tsconfig.node.json
+jsconfig.json			README.md			vite.config.ts
+LICENSE				resources
+package-lock.json		src
+trevorschulte@Trevors-MacBook-Pro claude-prototype-viewer % npm install
+npm warn deprecated eslint@8.57.1: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+
+added 442 packages, and audited 443 packages in 11s
+
+84 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+trevorschulte@Trevors-MacBook-Pro claude-prototype-viewer % npm fund
+artifact-viewer@0.0.0
+├── https://polar.sh/cva
+│   └── class-variance-authority@0.7.1
+├── https://github.com/sponsors/kossnocorp
+│   └── date-fns@3.6.0
+├── https://github.com/sponsors/gpbl
+│   └── react-day-picker@8.10.1
+├── https://opencollective.com/react-hook-form
+│   └── react-hook-form@7.71.0
+├─┬ https://github.com/wojtekmaj/react-pdf?sponsor=1
+│ │ └── react-pdf@10.3.0
+│ ├── https://github.com/wojtekmaj/make-cancellable-promise?sponsor=1
+│ │   └── make-cancellable-promise@2.0.0
+│ ├── https://github.com/wojtekmaj/make-event-props?sponsor=1
+│ │   └── make-event-props@2.0.0
+│ └── https://github.com/wojtekmaj/merge-refs?sponsor=1
+│     └── merge-refs@2.0.0
+├── https://github.com/sponsors/dcastil
+│   └── tailwind-merge@2.6.0
+├── https://github.com/sponsors/colinhacks
+│   └── zod@3.25.76
+├── https://opencollective.com/typescript-eslint
+│   └── @typescript-eslint/eslint-plugin@7.18.0, @typescript-eslint/scope-manager@7.18.0, @typescript-eslint/types@7.18.0, @typescript-eslint/type-utils@7.18.0, @typescript-eslint/typescript-estree@7.18.0, @typescript-eslint/utils@7.18.0, @typescript-eslint/visitor-keys@7.18.0, @typescript-eslint/parser@7.18.0
+├─┬ https://opencollective.com/postcss/
+│ │ └── autoprefixer@10.4.23, postcss@8.5.6, postcss-js@4.1.0, postcss-load-config@6.0.1, postcss-nested@6.2.0
+│ └── https://github.com/sponsors/rawify
+│     └── fraction.js@5.3.4
+├── https://github.com/vitejs/vite?sponsor=1
+│   └── vite@7.3.1
+├── https://github.com/sponsors/Brooooooklyn
+│   └── @napi-rs/canvas@0.1.88, @napi-rs/canvas-darwin-arm64@0.1.88
+├── https://opencollective.com/express
+│   └── cookie@1.1.1
+├─┬ https://opencollective.com/babel
+│ │ └── @babel/core@7.28.5
+│ └── https://opencollective.com/browserslist
+│     └── browserslist@4.28.1, caniuse-lite@1.0.30001764, update-browserslist-db@1.2.3
+├── https://paulmillr.com/funding/
+│   └── chokidar@3.6.0
+├── https://github.com/sponsors/antonk52
+│   └── lilconfig@3.1.3
+├── https://github.com/sponsors/ljharb
+│   └── resolve@1.22.11, is-core-module@2.16.1, function-bind@1.1.2, supports-preserve-symlinks-flag@1.0.0
+├── https://github.com/sponsors/SuperchupuDev
+│   └── tinyglobby@0.2.15
+└── https://github.com/sponsors/antfu
+    └── local-pkg@1.1.2, quansync@0.2.11
+
+trevorschulte@Trevors-MacBook-Pro claude-prototype-viewer % ls
+bin				package-lock.json		src
+components.json			package.json			tailwind.config.mjs
+digital_mailroom_mockup.html	postcss.config.js		tsconfig.app.json
+index.html			public				tsconfig.json
+jsconfig.json			README.default.md		tsconfig.node.json
+LICENSE				README.md			vite.config.ts
+node_modules			resources
+trevorschulte@Trevors-MacBook-Pro claude-prototype-viewer % npm run dev
+
+> artifact-viewer@0.0.0 dev
+> vite
+
+
+  VITE v7.3.1  ready in 511 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://10.33.226.222:5173/
+  ➜  press h + enter to show help
+
+warn - The class `duration-[400ms]` is ambiguous and matches multiple utilities.
+warn - If this is content and not a class, replace it with `duration-&lsqb;400ms&rsqb;` to silence this warning.
+10:36:24 AM [vite] (client) ✨ new dependencies optimized: lucide-react, @radix-ui/react-popover, @radix-ui/react-checkbox, @radix-ui/react-switch, @radix-ui/react-slot, class-variance-authority, clsx, tailwind-merge, react-pdf
+10:36:24 AM [vite] (client) ✨ optimized dependencies changed. reloading
+9:46:34 PM [vite] (client) hmr update /src/artifacts/agentic-drafting-m1.tsx, /src/index.css
+git clone https://github.com/codeseals/claude-prototype-viewer.git                
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+9:52:44 PM [vite] (client) hmr update /src/artifacts/index.tsx
+9:52:44 PM [vite] (client) hmr update /src/artifacts/exhibit-builder.tsx, /src/index.css
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  [Restored Jan 14, 2026 at 11:12:31 AM]
+Last login: Wed Jan 14 11:12:19 on console
+Restored session: Wed Jan 14 10:45:56 PST 2026
+trevorschulte@Trevors-MacBook-Pro claude-prototype-viewer % 
